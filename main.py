@@ -1,4 +1,8 @@
-"""One-line passive-aggressive note for a coffee machine left with two drops."""
+"""One-line passive-aggressive note for a coffee machine left with two drops.
+
+Revised after a local run: keeping one drop as evidence beat the
+rumor-with-caffeine draft because the visual gag is sharper.
+"""
 
 import os
 
